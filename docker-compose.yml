@@ -1,0 +1,12 @@
+services:
+  qfinance:
+    build: .
+    container_name: qfinance
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/app
+    environment:
+      - TZ=Asia/Tokyo
+    stdin_open: true
+    tty: true

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json; nb=json.load\\(open\\('/Users/jiawen.yan/Desktop/qfinance/src/sharp_ratio.ipynb'\\)\\); print\\(json.dumps\\({k:v for k,v in nb.items\\(\\) if k!='cells'}, indent=2\\)\\); print\\('cell count:', len\\(nb['cells']\\)\\); print\\('cell ids:', [c.get\\('id','?'\\) for c in nb['cells']]\\)\")",
+      "Bash(python3 _inject_backtest.py)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
